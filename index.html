@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechIt — Indi Virtual Solutions</title>
+  <meta name="description" content="Immersive VR/AR & enterprise software for defence and public sector. Design, build, manage mission-critical systems." />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root{
+      --bg-900:#071130; --bg-800:#0b1730; --muted:#B9C7D9; --text:#FFFFFF;
+      --accent-a:#A6FF3A; --accent-b:#00E5FF; --accent-c:#3A6BFF; --accent-d:#9B51FF; --accent-e:#FF3DA6;
+      --gradient: linear-gradient(90deg,var(--accent-a),var(--accent-b),var(--accent-c),var(--accent-d),var(--accent-e));
+      --glass: rgba(255,255,255,0.04); --radius:12px; --max-width:1200px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg-900);color:var(--text);font-family:Inter,system-ui,Arial}
+    a{color:inherit}
+    .site{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    /* Header */
+    header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo img{height:44px}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{opacity:0.9}
+
+    /* Hero */
+    .hero{display:flex;gap:40px;align-items:center;padding:56px 0}
+    .hero-left{flex:1}
+    .hero-right{flex:1;display:flex;justify-content:center}
+    h1{font-family:Poppins, sans-serif;font-weight:800;font-size:clamp(28px,4vw,48px);line-height:1.02;margin:0;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+    p.lead{color:var(--muted);font-size:1.05rem;max-width:640px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;margin-right:12px}
+    .btn.primary{background:var(--gradient);color:#04101f;box-shadow:0 10px 30px rgba(58,107,255,0.12)}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+
+    .hero-svg{
+      width:420px;
+      height:auto;
+      filter: drop-shadow(0 25px 45px rgba(0,0,0,0.5));
+    }
+
+    /* Services */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:6px 0 0 0;font-family:Poppins}
+
+    /* Case studies */
+    .cases{margin-top:48px}
+    .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .case{overflow:hidden;border-radius:12px}
+    .case img{width:100%;height:180px;object-fit:cover;display:block}
+    .case .cbody{padding:14px;background:var(--bg-800)}
+
+    /* Contact */
+    footer{margin-top:60px;padding:30px 0;border-top:1px solid rgba(255,255,255,0.03)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{flex-direction:column-reverse}
+      .grid,.case-grid{grid-template-columns:repeat(2,1fr)}
+      .hero-svg{width:320px}
+    } 
+    @media (max-width:600px){
+      .grid,.case-grid{grid-template-columns:1fr}
+      .hero-svg{width:260px}
+    }
+  </style>
+</head>
+<body>
+  <div class="site">
+
+    <!-- HEADER -->
+    <header class="top">
+      <div class="logo">
+        <img src="assets/techit logo.png" alt="TechIt logo">
+        <div>
+          <div style="font-weight:700">TechIt</div>
+          <div style="font-size:12px;color:var(--muted)">Indi Virtual Solutions</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Immersive solutions for mission-critical systems</h1>
+        <p class="lead">We design and deliver VR/AR experiences and enterprise software for defence and public sector — secure, reliable, and built to scale.</p>
+
+        <div style="margin-top:18px">
+          <a class="btn primary" href="#work">See Our Work</a>
+          <a class="btn ghost" href="#contact">Get Proposal</a>
+        </div>
+
+        <ul style="display:flex;gap:14px;margin-top:18px;color:var(--muted);list-style:none;padding:0">
+          <li>Government-ready</li>
+          <li>ISO-compliant delivery</li>
+          <li>Proven results</li>
+        </ul>
+      </div>
+
+      <!-- HERO RIGHT WITH SVG -->
+      <div class="hero-right">
+        <!-- 🔥 Inserted Optimized SVG Illustration -->
+        <img class="hero-svg" src="assets/tech company-rafiki (1).svg">
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2 style="font-family:Poppins">Services</h2>
+      <div class="grid">
+        <div class="card"><strong>VR Development</strong><h3>Immersive training & simulations</h3><p style="color:var(--muted)">Realistic simulations for training and situational awareness.</p></div>
+        <div class="card"><strong>AR Development</strong><h3>Field-assist & overlays</h3><p style="color:var(--muted)">Hands-free information overlays for operations & maintenance.</p></div>
+        <div class="card"><strong>Software Development</strong><h3>Enterprise systems & integrations</h3><p style="color:var(--muted)">Secure backend, scalable APIs, and system integrations.</p></div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="cases">
+      <h2 style="font-family:Poppins">Featured Work</h2>
+      <div class="case-grid">
+        <div class="case">
+          <img src="assets/vr dev.png" alt="VR project">
+          <div class="cbody"><strong>Simulation Suite</strong><p style="color:var(--muted);margin:6px 0 0 0">Reduced training time by 35% - immersive scenario-based training.</p></div>
+        </div>
+
+        <div class="case">
+          <img src="assets/ar dev.png" alt="AR project">
+          <div class="cbody"><strong>AR Field Assist</strong><p style="color:var(--muted);margin:6px 0 0 0">Live overlays for maintenance crews - 24/7 uptime.</p></div>
+        </div>
+
+        <div class="case">
+          <img src="assets/sw dev.png" alt="Enterprise software">
+          <div class="cbody"><strong>Secure Command Dashboard</strong><p style="color:var(--muted);margin:6px 0 0 0">Integrated data pipelines and role-based access control.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contact">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap">
+        <div style="max-width:520px">
+          <h3 style="font-family:Poppins">Get in touch</h3>
+          <p style="color:var(--muted)">Send an RFP or book a demo - we’ll respond within 48 hours.</p>
+          <p style="margin:8px 0 0 0">Email: ceo.techit.ind@gmail.com | Phone: +91 99580 40902</p>
+        </div>
+
+        <form style="min-width:280px;display:flex;flex-direction:column;gap:10px">
+          <input placeholder="Name" aria-label="Name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)">
+          <input placeholder="Company / Org" aria-label="Company" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)">
+          <input placeholder="Email" aria-label="Email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)">
+          <textarea placeholder="Message / RFP details" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)"></textarea>
+          <button style="padding:10px 14px;border-radius:10px;border:none;background:var(--gradient);color:#04101f;font-weight:700">Request Proposal</button>
+        </form>
+      </div>
+
+      <div style="text-align:center;margin-top:18px;color:var(--muted);font-size:13px">
+        © TechIt — Indi Virtual Solutions
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
